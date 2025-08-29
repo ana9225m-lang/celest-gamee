@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Celest Games Extension",
+  "description": "  "version": "1.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+const images = [
+  "celest1.jpg",
+  "celest2.jpg",
+  "celest3.jpg"
+  "celest4.jpg"
+"celest5.jpg"
+"celest6.jpg"
+"celest7.jpg"
+"celest8.jpg"
+"celest9.jpg"
+"celest10.jpg"]
+];
+5$ → https://throne.com/celestschurch/item/D4649731-60A5-4E82-BEF5-10E6DC83BA3A
+10$ → https://throne.com/celestschurch/item/DA65A111-779E-4BF3-8FB1-4E90545DA571
+20$ → https://throne.com/celestschurch/item/FE7C6B9F-9837-4F53-8A85-63E695C0EBE3
+50$ → https://throne.com/celestschurch/item/553723BA-B9DC-4960-B79B-0FEA04096EB6
+ tributeLinks = {
+  5: "https://throne.com/celestschurch/item/D4649731-60A5-4E82-BEF5-10E6DC83BA3A",
+  10: "https://throne.com/celestschurch/item/DA65A111-779E-4BF3-8FB1-4E90545DA571",
+  20: "https://throne.com/celestschurch/item/FE7C6B9F-9837-4F53-8A85-63E695C0EBE3",
+  50: "https://throne.com/celestschurch/item/553723BA-B9DC-4960-B79B-0FEA04096EB6"
+};
+window.open(tributeLinks[tribute], "_blank");
+window.open(tributeLinks[card.tribute], "_blank");
+window.open(tributeLinks[tribute], "_blank")
